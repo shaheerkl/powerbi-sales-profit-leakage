@@ -98,3 +98,37 @@ The following diagram illustrates the actual Power BI data model, including fact
 
 ![Power BI Data Model](images/data-model.png)
 
+
+
+
+## Dashboard Pages & Features
+
+The Power BI report contains six interactive pages designed to analyse sales performance, profitability, discount impact, regional performance and business opportunities.
+
+### 1. Executive Overview
+Provides a high-level view of business performance through key performance indicators, sales trends and regional profitability.
+
+### 2. Discount & Profitability
+Examines the relationship between discount levels and profitability, identifying loss-making products, sub-categories and discount bands.
+
+### 3. Regional & Customer Analysis
+Evaluates sales and profit across regions, states and customer segments, highlighting top-performing and loss-making customers.
+
+### 4. Business Recommendations
+Highlights key profitability issues and translates analytical findings into actionable business recommendations.
+
+### 5. Discount Scenario Analysis
+Evaluates estimated profit changes under different discount caps and assumed sales-volume loss scenarios.
+
+### 6. Regional Target Analysis
+Compares regional sales against illustrative targets, measuring target attainment and identifying regional performance gaps.
+
+### Additional Power BI Features
+
+- Interactive slicers and report navigation.
+- Product-level drillthrough.
+- Report-page tooltip for additional discount insights.
+- Row-Level Security (RLS) with four regional roles.
+- Dynamic discount scenario analysis.
+- Year-over-year and year-to-date calculations.
+
