@@ -88,3 +88,13 @@ The roles must also be configured with appropriate users in Power BI Service aft
 **South Role**
 
 ![South RLS Validation](images/rls-south.png)
+
+
+
+
+### Data Model Diagram
+
+The following diagram illustrates the actual Power BI data model, including fact tables, dimension tables, the intermediate cleaned-orders table, and disconnected scenario parameter tables.
+
+![Power BI Data Model](images/data-model.png)
+
