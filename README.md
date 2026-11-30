@@ -179,3 +179,11 @@ Compares regional sales against illustrative targets, measuring target attainmen
 - Dynamic discount scenario analysis.
 - Year-over-year and year-to-date calculations.
 
+
+
+### Currency Note
+
+The financial values in the Power BI report are displayed using the Indian Rupee (INR ₹) currency format for presentation purposes.
+
+The original Sample Superstore dataset uses US Dollars (USD). No USD-to-INR currency conversion was performed. Therefore, the displayed INR symbol does not represent actual converted Indian Rupee values.
+
