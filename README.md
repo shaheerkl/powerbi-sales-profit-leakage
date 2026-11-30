@@ -20,6 +20,53 @@ The project uses a hybrid data model consisting of sales and target fact tables,
 | Dim_Geography | Provides geographical attributes such as state and city. |
 | Clean_Orders | Intermediate cleaned orders table connecting customer, product and geography information with sales records. |
 
+
+
+## Dataset Description
+
+### Data Source
+
+This project uses the Sample Superstore dataset, a retail sales dataset containing order-level transaction records.
+
+The dataset covers the period from 2014 to 2017 and contains approximately 10,000 order lines.
+
+### Key Data Attributes
+
+The dataset includes information related to:
+
+- **Orders:** Order ID, Order Date and Ship Date.
+- **Products:** Product ID, Product Name, Category and Sub-Category.
+- **Customers:** Customer ID, Customer Name and Segment.
+- **Geography:** Region, State, City and Postal Code.
+- **Sales Performance:** Sales, Quantity, Discount and Profit.
+- **Shipping:** Ship Mode and shipping duration.
+
+### Additional Tables Created
+
+To support business analysis, additional tables were created during data preparation and modelling:
+
+| Table | Description |
+|---|---|
+| Clean_Orders | Cleaned and transformed order-level data. |
+| Fact_Sales | Sales transaction fact table. |
+| Fact_Targets | Monthly regional sales targets created for target analysis. |
+| Dim_Date | Date dimension for time-based analysis. |
+| Dim_Product | Product attributes. |
+| Dim_Customer | Customer attributes. |
+| Dim_Geography | Geographic attributes. |
+| Dim_Region | Unique regional values for regional analysis and security. |
+
+### Target Data Assumption
+
+The original dataset does not contain actual company sales targets. A separate monthly regional target dataset was created for this project.
+
+These targets are synthetic and are used only for illustrative performance comparison. They should not be interpreted as actual company-approved targets.
+
+### Data Preparation
+
+The dataset was cleaned and transformed using Power Query. The preparation process included data type handling, text cleaning, duplicate checks, helper-column creation and the separation of transaction data into analytical tables.
+
+
 ### Model Design
 
 The model uses `Clean_Orders` as an intermediate table for customer, product and geography filtering. `Dim_Region` connects directly to both fact tables.
