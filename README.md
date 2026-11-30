@@ -187,3 +187,65 @@ The financial values in the Power BI report are displayed using the Indian Rupee
 
 The original Sample Superstore dataset uses US Dollars (USD). No USD-to-INR currency conversion was performed. Therefore, the displayed INR symbol does not represent actual converted Indian Rupee values.
 
+
+
+## DAX Measures & Business Calculations
+
+DAX measures were developed to calculate business KPIs, evaluate profitability, analyse year-over-year performance and support interactive scenario modelling.
+
+### Core Business KPIs
+
+| Measure | Purpose |
+|---|---|
+| Total Sales | Calculates overall sales. |
+| Total Profit | Calculates overall profit. |
+| Profit Margin % | Evaluates profit relative to sales. |
+| Total Orders | Counts orders. |
+| Average Discount % | Analyses average discount levels. |
+
+### Time Intelligence
+
+| Measure | Purpose |
+|---|---|
+| Sales LY | Calculates sales for the previous year. |
+| Profit LY | Calculates profit for the previous year. |
+| Sales YoY % | Measures year-over-year sales growth. |
+| Profit YoY % | Measures year-over-year profit growth. |
+| Sales YTD | Calculates cumulative sales year to date. |
+| Profit Margin LY | Calculates previous-year profit margin. |
+| Profit Margin Change (pp) | Measures profit margin movement in percentage points. |
+
+### Discount & Profitability Analysis
+
+- Loss-Making Lines
+- Loss-Making Lines %
+- Potential Discount Savings
+- Headline Insight
+
+These measures support the identification of unprofitable transactions and discount-related profitability issues.
+
+### Discount Scenario Modelling
+
+- Profit Change at Cap
+- Estimated Profit After Cap
+- Scenario Profit
+
+Disconnected parameter tables allow users to interactively select discount caps and assumed volume-loss percentages.
+
+The scenario analysis is illustrative and depends on the assumptions selected by the user. It is not a guaranteed financial forecast.
+
+### Regional Target Analysis
+
+- Target Attainment %
+- Target Gap
+- Total Sales Target
+
+These measures compare regional sales performance against illustrative monthly targets.
+
+### Dynamic Display Measures
+
+- Loss-Making Lines Display
+- Target Gap Display
+
+These measures improve the presentation of calculated results in report visuals.
+
