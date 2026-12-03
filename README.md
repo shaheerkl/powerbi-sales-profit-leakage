@@ -249,3 +249,40 @@ These measures compare regional sales performance against illustrative monthly t
 
 These measures improve the presentation of calculated results in report visuals.
 
+
+
+## Business Findings & Insights
+
+### 1. Overall Performance
+
+- Total Sales: ₹2.30M
+- Total Profit: ₹286K
+- Profit Margin: 12.47%
+- Overall Target Attainment: 92.53%
+
+### 2. Discount Impact on Profitability
+
+Profitability deteriorates significantly at higher discount levels.
+
+- No Discount generated approximately ₹321K profit.
+- The 21–30% discount band recorded approximately ₹10.4K loss.
+- The 31–50% discount band recorded approximately ₹48.4K loss.
+- Discounts above 50% recorded approximately ₹76.6K loss.
+
+### 3. Loss-Making Sales Lines
+
+The percentage of loss-making sales lines increases sharply at higher discount levels.
+
+- 21–30% discount: 91.63%
+- 31–50% discount: 91.61%
+- Above 50% discount: 100%
+
+### 4. Regional Profitability
+
+- West recorded the highest regional profit at approximately ₹108K.
+- East followed with approximately ₹92K.
+- Central recorded the lowest regional profit at approximately ₹40K.
+
+### 5. Target Performance
+
+Overall target attainment was 92.53%, indicating that sales remained below the illustrative target benchmark.
