@@ -1,6 +1,34 @@
 # powerbi-sales-profit-leakage
 
 
+## Project Overview
+
+Sales Profitability & Discount Leakage is an end-to-end Power BI business intelligence project focused on analysing retail sales performance, identifying profitability issues and evaluating the impact of discounting strategies.
+
+The project uses the Sample Superstore dataset covering 2014–2017 and includes interactive dashboards, DAX calculations, scenario analysis, regional target comparisons and Row-Level Security.
+
+### Business Problem
+
+Increasing sales does not necessarily translate into increasing profitability.
+
+The project investigates the following business questions:
+
+- Which product categories and sub-categories generate the highest and lowest profits?
+- How do discount levels affect profitability?
+- Which products and customer accounts generate negative profit?
+- Which regions and customer segments contribute most to overall profit?
+- How do regional sales compare against illustrative sales targets?
+- How could different discount caps affect estimated profitability?
+
+### Project Objectives
+
+1. Analyse sales and profitability trends.
+2. Identify discount-related profitability leakage.
+3. Evaluate product, customer and regional performance.
+4. Develop interactive discount scenario analysis.
+5. Compare regional sales against illustrative targets.
+6. Implement region-based Row-Level Security.
+
 
 ## Data Model & Relationships
 
