@@ -286,3 +286,57 @@ The percentage of loss-making sales lines increases sharply at higher discount l
 ### 5. Target Performance
 
 Overall target attainment was 92.53%, indicating that sales remained below the illustrative target benchmark.
+
+
+
+### 6. Discount & Profitability Analysis
+
+#### Category Performance
+
+- Technology generated approximately ₹145K profit.
+- Office Supplies generated approximately ₹122K profit.
+- Furniture generated approximately ₹18K profit.
+
+Furniture showed substantially lower profit contribution compared with the other categories.
+
+#### Discount Leakage
+
+Profit by discount band revealed a significant deterioration at higher discount levels:
+
+| Discount Band | Profit |
+|---|---:|
+| No Discount | +₹321K |
+| 1–10% | +₹9K |
+| 11–20% | +₹92K |
+| 21–30% | -₹10K |
+| 31–50% | -₹48K |
+| Above 50% | -₹77K |
+
+The three discount bands above 20% collectively recorded approximately ₹135K in losses.
+
+#### Loss-Making Sales Lines
+
+The percentage of loss-making sales lines increased significantly at higher discount levels:
+
+- 21–30%: 91.63%
+- 31–50%: 91.61%
+- Above 50%: 100%
+
+#### Sub-Category Performance
+
+- Copiers generated approximately ₹56K profit.
+- Phones generated approximately ₹45K profit.
+- Accessories generated approximately ₹42K profit.
+- Tables recorded approximately ₹18K loss.
+- Bookcases recorded approximately ₹3K loss.
+
+#### Loss-Making Products
+
+The Bottom 10 Products analysis identified several products with substantial negative profitability. The Cubify CubeX 3D Printer Double Head Print recorded the largest displayed loss at approximately ₹8.9K.
+
+### Business Implications
+
+1. Review discount approvals for transactions exceeding 20%.
+2. Investigate products and sub-categories with recurring negative profitability.
+3. Review pricing and cost structures for Furniture, Tables and Bookcases.
+4. Protect profitable product categories and sub-categories through margin-focused sales strategies.
