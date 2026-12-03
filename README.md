@@ -479,3 +479,47 @@ The model estimates discount recovery from sales above the selected discount cap
 - Customer behaviour and demand elasticity are not modelled.
 - Changes in product costs are not modelled.
 - Results are illustrative scenario estimates, not guaranteed financial savings or forecasts.
+
+
+
+### 10. Regional Target Analysis
+
+This analysis compares regional sales performance against illustrative monthly sales targets.
+
+#### Overall Performance
+
+| Metric | Result |
+|---|---:|
+| Overall Target Attainment | 92.53% |
+| Overall Target Gap | -₹185,455.14 |
+| Overall Sales Target | ₹2.48M |
+
+#### Regional Target Attainment
+
+| Region | Attainment | Target Gap |
+|---|---:|---:|
+| West | 107.89% | +₹53,073.82 |
+| East | 93.74% | -₹45,322.76 |
+| South | 84.15% | -₹73,782.09 |
+| Central | 80.76% | -₹119,424.11 |
+
+#### Key Findings
+
+- West was the only region to exceed its target, achieving 107.89% attainment.
+- East achieved 93.74% of its target.
+- South achieved 84.15% of its target.
+- Central recorded the lowest attainment at 80.76%.
+- Central had the largest regional shortfall of approximately ₹119.4K.
+
+#### Business Implications
+
+1. Investigate the factors contributing to West's stronger target performance.
+2. Review Central's sales performance and identify opportunities to improve target attainment.
+3. Examine product mix, discounting and customer performance in South and East.
+4. Use regional target gaps to support performance monitoring and planning.
+
+#### Target Assumptions
+
+The regional sales targets are synthetic monthly targets created specifically for this portfolio project.
+
+They are illustrative benchmarks and do not represent actual company-approved sales targets.
