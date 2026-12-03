@@ -386,3 +386,62 @@ The Bottom 10 Customers analysis identified Cindy Stewart as the largest loss-ma
 2. Identify the product and discount combinations driving West's stronger profitability.
 3. Maintain focus on profitable Consumer and Corporate customer segments.
 4. Review transaction-level profitability for the bottom 10 customers before making customer-specific pricing decisions.
+
+
+
+### 8. Business Recommendations
+
+The analysis identified four strategic opportunities for improving profitability.
+
+#### 1. Discount Policy Review
+
+**Finding:** Higher discounts are associated with a greater percentage of loss-making sales lines.
+
+**Evidence:**
+- 21–30% discount: 91.63% loss-making.
+- 31–50% discount: 91.61% loss-making.
+- Above 50% discount: 100% loss-making.
+
+**Recommended Action:** Review high-discount transactions and introduce approval controls for discounts above 20%.
+
+**Risk:** Restricting discounts may affect sales volume and customer retention.
+
+#### 2. Product Profitability
+
+**Finding:** Certain product sub-categories generate negative profit, particularly Tables and Bookcases.
+
+**Recommended Action:** Review pricing, costs and discount policies for loss-making products.
+
+**Risk:** Pricing changes may affect product demand and customer satisfaction.
+
+#### 3. Regional Performance
+
+**Finding:** Regional sales and profitability vary across the business.
+
+**Recommended Action:** Review underperforming regions and adjust sales and discount strategies.
+
+**Expected Impact:** Potential improvement in regional profitability and target attainment.
+
+#### 4. Customer Profitability
+
+**Finding:** Some customers generate low or negative profit.
+
+**Recommended Action:** Review customer-level discounts, costs and account strategies before making pricing decisions.
+
+**Risk:** Pricing changes may affect customer retention.
+
+### Key Business Metrics
+
+- Overall loss-making rate: 18.72%
+- Loss-making sales lines: 1,871
+- Potential discount savings: ₹87.54K
+
+### Methodology & Assumptions
+
+- Analysis covers Sample Superstore sales data from 2014–2017.
+- Sales targets are synthetic and used for demonstration.
+- Loss-making sales lines are identified using negative profit.
+- Potential discount savings are illustrative and assume sales volume remains unchanged.
+- Actual financial impact may differ due to pricing, costs and customer behavior.
+
+These recommendations represent potential improvement opportunities, not guaranteed financial recovery.
