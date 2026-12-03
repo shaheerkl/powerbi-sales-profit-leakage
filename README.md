@@ -445,3 +445,37 @@ The analysis identified four strategic opportunities for improving profitability
 - Actual financial impact may differ due to pricing, costs and customer behavior.
 
 These recommendations represent potential improvement opportunities, not guaranteed financial recovery.
+
+
+
+### 9. Discount Scenario Analysis
+
+Developed an interactive what-if analysis to evaluate the potential profitability impact of introducing discount caps under different assumed sales-volume-loss scenarios.
+
+#### Key Metrics
+
+| Metric | Displayed Value |
+|---|---:|
+| Current Profit | ₹286K |
+| Estimated Profit After Cap | ₹365K |
+| Profit Change at Cap | +₹78.78K |
+
+#### Scenario Modelling Features
+
+- Interactive maximum discount cap parameter.
+- Assumed sales-volume-loss parameter.
+- Regional filtering.
+- Actual versus estimated profit comparison.
+- Dynamic DAX calculations.
+
+#### Methodology
+
+The model estimates discount recovery from sales above the selected discount cap. An assumed volume-loss percentage is then applied to the modelled recovery.
+
+#### Assumptions and Limitations
+
+- Sales above the selected discount cap are used to estimate potential discount recovery.
+- The assumed volume loss is applied to the modelled recovery.
+- Customer behaviour and demand elasticity are not modelled.
+- Changes in product costs are not modelled.
+- Results are illustrative scenario estimates, not guaranteed financial savings or forecasts.
