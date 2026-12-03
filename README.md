@@ -551,3 +551,35 @@ This analysis compares regional sales performance against illustrative monthly s
 The regional sales targets are synthetic monthly targets created specifically for this portfolio project.
 
 They are illustrative benchmarks and do not represent actual company-approved sales targets.
+
+
+
+## Assumptions & Limitations
+
+### Data Assumptions
+
+- The analysis uses the Sample Superstore dataset covering 2014–2017.
+- The original financial values are in USD.
+- The report displays the original values using INR (₹) formatting for presentation. No USD-to-INR conversion was performed.
+- Sales targets are synthetic monthly regional targets created for this portfolio project.
+
+### Discount Scenario Assumptions
+
+- Potential discount recovery is estimated from sales above the selected discount cap.
+- An assumed sales-volume loss percentage is applied to the estimated discount recovery.
+- Customer behaviour and demand elasticity are not modelled.
+- Changes in product costs are not modelled.
+- Scenario outputs are illustrative estimates, not guaranteed savings or financial forecasts.
+
+### Analytical Limitations
+
+- Findings are based on the available Sample Superstore dataset and its historical period.
+- Synthetic targets should not be interpreted as actual company-approved targets.
+- Profitability findings identify areas for investigation but do not establish the underlying business cause.
+- Recommendations require further validation using actual business costs, pricing policies and customer information.
+
+### Security Limitations
+
+- Four region-based RLS roles were tested using Power BI Desktop's View as functionality.
+- Published Power BI Service access must be verified separately by assigning users to the appropriate roles.
+- Publishing a report publicly must not be treated as a secure way to enforce RLS.
