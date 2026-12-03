@@ -340,3 +340,49 @@ The Bottom 10 Products analysis identified several products with substantial neg
 2. Investigate products and sub-categories with recurring negative profitability.
 3. Review pricing and cost structures for Furniture, Tables and Bookcases.
 4. Protect profitable product categories and sub-categories through margin-focused sales strategies.
+
+
+
+### 7. Regional & Customer Analysis
+
+#### Regional Performance
+
+| Region | Sales | Profit |
+|---|---:|---:|
+| West | ₹0.73M | ₹108K |
+| East | ₹0.68M | ₹92K |
+| Central | ₹0.50M | ₹40K |
+| South | ₹0.39M | ₹47K |
+
+- West recorded the highest regional sales and profit.
+- East was the second-highest contributor.
+- Central generated more sales than South but recorded lower profit.
+
+#### State-Level Profitability
+
+- California recorded approximately ₹76K profit.
+- New York recorded approximately ₹74K profit.
+- Washington recorded approximately ₹33K profit.
+
+#### Customer Segment Performance
+
+| Segment | Profit |
+|---|---:|
+| Consumer | ₹134K |
+| Corporate | ₹92K |
+| Home Office | ₹60K |
+
+Consumer customers contributed the highest profit among the three segments.
+
+#### Customer Profitability
+
+The Top 10 Customers analysis identified Tamara Chand as the highest profit contributor, with approximately ₹9K profit.
+
+The Bottom 10 Customers analysis identified Cindy Stewart as the largest loss-making customer, with approximately ₹6.6K in negative profit.
+
+#### Business Implications
+
+1. Investigate Central's lower profit contribution relative to its sales.
+2. Identify the product and discount combinations driving West's stronger profitability.
+3. Maintain focus on profitable Consumer and Corporate customer segments.
+4. Review transaction-level profitability for the bottom 10 customers before making customer-specific pricing decisions.
