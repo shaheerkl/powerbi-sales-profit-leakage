@@ -146,7 +146,14 @@ Each role uses matching regional filters to ensure that users can access only th
 The roles must also be configured with appropriate users in Power BI Service after publishing. Desktop testing alone does not confirm published user access.
 
 
+
 ### RLS Validation Evidence
+
+The four regional security roles were tested using Power BI Desktop's View as functionality.
+
+**Security Role Configuration**
+
+![RLS Roles Setup](images/rls-roles-setup.png)
 
 **West Role**
 
@@ -163,6 +170,7 @@ The roles must also be configured with appropriate users in Power BI Service aft
 **South Role**
 
 ![South RLS Validation](images/rls-south.png)
+
 
 
 
