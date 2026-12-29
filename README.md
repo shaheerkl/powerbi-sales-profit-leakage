@@ -48,7 +48,17 @@ The project uses a hybrid data model consisting of sales and target fact tables,
 | Dim_Geography | Provides geographical attributes such as state and city. |
 | Clean_Orders | Intermediate cleaned orders table connecting customer, product and geography information with sales records. |
 
+### Model Design
 
+The model uses `Clean_Orders` as an intermediate table for customer, product and geography filtering. `Dim_Region` connects directly to both fact tables.
+
+The model also includes inactive direct relationships between `Fact_Sales` and selected dimensions.
+
+This is a hybrid model rather than a conventional pure star schema.
+
+### Relationship Configuration
+
+Relationships use one-to-many, many-to-one and one-to-one cardinalities, depending on the tables involved. Single-direction filtering is used in most relationships, with a bidirectional relationship between `Clean_Orders` and `Fact_Sales`.
 
 ## Dataset Description
 
@@ -95,17 +105,7 @@ These targets are synthetic and are used only for illustrative performance compa
 The dataset was cleaned and transformed using Power Query. The preparation process included data type handling, text cleaning, duplicate checks, helper-column creation and the separation of transaction data into analytical tables.
 
 
-### Model Design
 
-The model uses `Clean_Orders` as an intermediate table for customer, product and geography filtering. `Dim_Region` connects directly to both fact tables.
-
-The model also includes inactive direct relationships between `Fact_Sales` and selected dimensions.
-
-This is a hybrid model rather than a conventional pure star schema.
-
-### Relationship Configuration
-
-Relationships use one-to-many, many-to-one and one-to-one cardinalities, depending on the tables involved. Single-direction filtering is used in most relationships, with a bidirectional relationship between `Clean_Orders` and `Fact_Sales`.
 
 
 
